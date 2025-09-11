@@ -1,7 +1,9 @@
 # Enlab Tech
 
 🚀 **Your 360° Partner for Comprehensive Digital Solutions**  
-At **Enlab Tech**, we deliver a full spectrum of digital services, covering **WordPress, Shopify, Odoo, Squarespace, Webflow, n8n, SEO, analytics, hosting, VPN**, and more. From custom development to ongoing support, we build, secure, and scale your online presence with precision and innovation.
+At **Enlab Tech**, we deliver a full spectrum of digital services, covering WordPress, Shopify, Odoo, Squarespace, Webflow, n8n, SEO, analytics, hosting, VPN, and more. From custom development to ongoing support, we build, secure, and scale your online presence with precision and innovation.
+
+Founded in 2025, we are a privately held IT Services and IT Consulting company with 2-10 employees, based in Dhaka, Bangladesh.
 
 ---
 
@@ -41,19 +43,56 @@ We leverage cutting-edge tools to deliver high-performing, secure solutions:
 ---
 
 ## 📂 Featured Projects
-- 🔗 [Custom CMS Solutions](https://www.enlabtech.com/projects/cms) – Tailored WordPress, Shopify, and Webflow sites  
-- 🔗 [E-commerce Stores](https://www.enlabtech.com/projects/ecommerce) – High-converting WooCommerce and Shopify setups  
-- 🔗 [Automation Workflows](https://www.enlabtech.com/projects/automation) – n8n-driven business optimizations  
-- 🔗 [SEO Success Stories](https://www.enlabtech.com/projects/seo) – Boosting rankings and visibility  
+All our featured projects are completed on time and delivered seamlessly to clients. Take a look at our portfolio:
+
+- 🔗 [Our Services & Portfolio](https://enlab.net/our-services) – Explore custom CMS solutions, e-commerce stores, automation workflows, and SEO success stories  
+
+---
+
+## 👤 Meet the Founder
+**Hi, I’m Bips.**  
+Founder & CEO, Enlab Tech.  
+
+At Enlab, our vision is to empower businesses worldwide with innovative web and digital solutions that are simple, scalable, and impactful—helping brands grow, connect, and thrive in the digital era.  
+
+We believe every project should reflect the unique goals of our clients. That’s why we focus on collaboration, clear communication, and building solutions that truly add value.  
+
+Looking forward, Enlab strives to be recognized as a trusted partner for businesses worldwide, empowering them with user-friendly, scalable, and innovative digital solutions.
+
+---
+
+## ❓ Frequently Asked Questions
+- **What is the budget for the project?**  
+  The budget depends on the size, complexity, and requirements of each project. We work closely with our clients to understand their goals and provide a customized proposal that fits their needs. Contact us for a detailed quote and consultation.
+
+- **How many days does it take to develop a project?**  
+  The timeline depends on the complexity and scope of your project. Simple projects can take a few weeks, while larger, more complex projects may take several months. After understanding your requirements, we provide a clear schedule and estimated delivery time.
+
+- **Can design edits be made during design time?**  
+  Yes! We welcome your feedback during the design phase. Our goal is to ensure the final design aligns perfectly with your vision. Minor edits are included as part of the process, and we can discuss adjustments for larger changes if needed.
+
+- **Do you provide ongoing support after the project is completed?**  
+  Yes! We offer post-launch support to ensure your project runs smoothly. Our team is available to fix issues, provide updates, and assist with any questions you may have after delivery.
+
+- **What information do you need to start a project?**  
+  To get started, we need details about your goals, target audience, project scope, and any existing branding or assets. The more information you provide, the better we can tailor the solution to your needs.
+
+- **Can I request additional features after the project has started?**  
+  Absolutely! Additional features can be added, though they may affect the timeline and budget. We’ll provide an updated proposal and schedule before implementing any new requirements.
 
 ---
 
 ## 🤝 Let’s Collaborate
 Ready to elevate your digital presence? Let’s build something extraordinary together.
 
-📧 Email: **hello@enlabtech.com**  
-🌐 Website: [www.enlabtech.com](https://www.enlabtech.com)  
+📧 Email: **info@enlab.net**  
+☎️ Helpline: **+880-9658002596**  
+🌐 Website: [www.enlab.net](https://www.enlab.net)  
 💼 LinkedIn: [Enlab Tech](https://www.linkedin.com/company/enlabtech)  
+📘 Facebook: [Enlab Tech](https://www.facebook.com/enlabtech)  
+📸 Instagram: [Enlab Tech](https://www.instagram.com/enlabtech)  
+🐦 X: [Enlab Tech](https://x.com/enlabtech)  
+💻 GitHub: [Enlab Tech](https://github.com/enlabtech)  
 
 ---
 
@@ -83,6 +122,7 @@ Click to expand each category for a complete list of our 530 services:
 
 <details>
 <summary><b>WordPress Services (70)</b></summary>
+
 1. Custom WordPress website development  
 2. Bespoke WordPress sites tailored to needs  
 3. Custom WordPress theme development  
@@ -153,10 +193,12 @@ Click to expand each category for a complete list of our 530 services:
 68. WordPress custom plugin audits  
 69. WordPress accessibility compliance  
 70. WordPress e-commerce enhancements  
+
 </details>
 
 <details>
 <summary><b>Shopify Services (70)</b></summary>
+
 71. Custom Shopify website development  
 72. Bespoke Shopify stores  
 73. Shopify custom theme development  
@@ -227,10 +269,12 @@ Click to expand each category for a complete list of our 530 services:
 138. Shopify custom app audits  
 139. Shopify accessibility compliance  
 140. Shopify headless development  
+
 </details>
 
 <details>
 <summary><b>Odoo Services (63)</b></summary>
+
 141. Custom Odoo ERP/CRM development  
 142. Bespoke Odoo applications  
 143. Odoo module development & customization  
@@ -294,10 +338,12 @@ Click to expand each category for a complete list of our 530 services:
 201. Odoo industry-specific solutions  
 202. Odoo POS integration  
 203. Odoo custom reporting & analytics  
+
 </details>
 
 <details>
 <summary><b>Squarespace Services (55)</b></summary>
+
 371. Custom Squarespace website development  
 372. Bespoke Squarespace sites  
 373. Squarespace template customization  
@@ -353,10 +399,12 @@ Click to expand each category for a complete list of our 530 services:
 423. Squarespace custom blog setup  
 424. Squarespace analytics integration  
 425. Squarespace accessibility compliance  
+
 </details>
 
 <details>
 <summary><b>Webflow Services (20)</b></summary>
+
 426. Custom Webflow website development  
 427. Bespoke Webflow designs  
 428. Webflow template customization  
@@ -377,10 +425,12 @@ Click to expand each category for a complete list of our 530 services:
 443. Webflow cross-device testing  
 444. Webflow emergency site recovery  
 445. Webflow training & tutorials  
+
 </details>
 
 <details>
 <summary><b>n8n Services (15)</b></summary>
+
 446. n8n workflow setup & configuration  
 447. Custom n8n automation development  
 448. n8n API integrations  
@@ -396,10 +446,12 @@ Click to expand each category for a complete list of our 530 services:
 458. n8n custom trigger/action development  
 459. n8n training & onboarding  
 460. n8n emergency troubleshooting  
+
 </details>
 
 <details>
 <summary><b>Other CMS Services (66)</b></summary>
+
 461. Custom Drupal/Joomla/Magento development  
 462. Bespoke CMS sites  
 463. Custom theme/module/extension development  
@@ -466,10 +518,12 @@ Click to expand each category for a complete list of our 530 services:
 524. CMS accessibility compliance  
 525. CMS custom content types  
 526. CMS platform-specific migrations  
+
 </details>
 
 <details>
 <summary><b>SEO & Analytics Services (40)</b></summary>
+
 527. Keyword research and targeting  
 528. Content creation and optimization  
 529. Header tag optimization (H1-H6)  
@@ -510,10 +564,12 @@ Click to expand each category for a complete list of our 530 services:
 564. Search Console sitemap submission  
 565. Search Console crawl error resolution  
 566. Search Console mobile usability  
+
 </details>
 
 <details>
 <summary><b>Google & Infrastructure Services (60)</b></summary>
+
 567. Search Console Core Web Vitals  
 568. Search Console security alerts  
 569. Google Ads campaign setup  
@@ -574,10 +630,12 @@ Click to expand each category for a complete list of our 530 services:
 624. Hosting control panel customization  
 625. SSL certificate installation for domains  
 626. Database hosting & optimization  
+
 </details>
 
 <details>
 <summary><b>VPN & Security Services (20)</b></summary>
+
 627. VPN setup & configuration  
 628. Custom VPN server deployment  
 629. VPN client integration for websites  
@@ -598,10 +656,12 @@ Click to expand each category for a complete list of our 530 services:
 644. VPN usage analytics & reporting  
 645. Emergency VPN troubleshooting  
 646. VPN training & user guides  
+
 </details>
 
 <details>
 <summary><b>Custom Support & Additional Services (50)</b></summary>
+
 647. Custom CMS consulting & strategy  
 648. Custom API development for unique needs  
 649. Bespoke third-party integrations  
@@ -652,6 +712,7 @@ Click to expand each category for a complete list of our 530 services:
 694. Custom analytics integrations  
 695. Custom content strategy development  
 696. Custom social media campaign management  
+
 </details>
 
 ---
